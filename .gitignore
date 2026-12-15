@@ -1,0 +1,19 @@
+# Entornos y cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Graphify (excluido por SPEC)
+graphify-out/
+
+# Salidas intermedias pesadas de simulación y render
+data/
+*.npz
+*.npy
+*.raw
+video/tmp_*
+video/frames_all/
