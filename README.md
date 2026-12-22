@@ -18,7 +18,7 @@ Simulación 2D propia de las ecuaciones de **Navier–Stokes incompresibles** en
 
 ## Cómo ejecutar
 
-Desde la raíz del proyecto (`/home/rixuko/navier-stokes`):
+Desde la raíz del proyecto (`assets/`):
 
 ### 1. Pruebas físicas (`pytest`)
 
